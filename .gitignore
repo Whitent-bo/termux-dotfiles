@@ -1,0 +1,19 @@
+# Archivos de secretos y credenciales locales
+.secrets.env
+*.local
+.env
+*.key
+*.pem
+*.token
+
+# Respaldos
+*.bak
+*.old
+*~
+
+# Cachés y temporales
+.cache/
+.npm/
+node_modules/
+.bash_history
+.termux-backups/
