@@ -69,3 +69,10 @@ if [ -z "$GITHUB_PERSONAL_ACCESS_TOKEN" ] && command -v gh >/dev/null 2>&1; then
   fi
   unset _gh_token
 fi
+
+# Added by Antigravity CLI installer
+export PATH="$HOME/.local/bin:$PATH"
+
+# Free Claude Code (FCC) Aliases
+alias claude-fcc="fcc-claude"
+alias agy-fcc="fcc-agy"

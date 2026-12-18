@@ -78,18 +78,23 @@ Tienes dos métodos compatibles sin tocar el código rastreado por Git:
 ├── .bashrc                     # Configuración principal del shell
 ├── .gitignore                  # Reglas para no subir credenciales ni temporales
 ├── .secrets.env.example        # Plantilla segura para variables de entorno
+├── AGENTS.md                   # Reglas de seguridad para Antigravity
 ├── install.sh                  # Script de instalación y respaldo automático
 ├── README.md                   # Esta documentación
+├── .agents/
+│   └── skills/
+│       └── github-push-protection/ # Auditoría automática de secretos antes de push
 ├── .termux/
 │   ├── colors.properties       # Paleta de colores Dracula
 │   ├── termux.properties       # Comportamiento de teclado y pantalla
 │   └── font.ttf                # Nerd Font con iconos
 ├── .config/
+│   ├── fish/                   # Configuración de Fish shell
 │   ├── neofetch/               # Configuración y banner ASCII Dracula
 │   └── glow/                   # Configuración para renderizar Markdown
 └── .gemini/
     └── config/
-        └── mcp_config.json     # Configuración segura para servidor GitHub MCP
+        └── mcp_config.json     # Configuración segura para servidores MCP (GitHub, MarkItDown)
 ```
 
 ---

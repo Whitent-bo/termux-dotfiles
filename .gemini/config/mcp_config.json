@@ -3,6 +3,10 @@
     "github": {
       "command": "npx",
       "args": ["-y", "@modelcontextprotocol/server-github"]
+    },
+    "markitdown": {
+      "command": "node",
+      "args": ["/data/data/com.termux/files/home/.local/share/markitdown/server.js"]
     }
   }
 }

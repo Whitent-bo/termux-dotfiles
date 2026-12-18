@@ -13,11 +13,15 @@ pkg install -y \
   eza \
   bat \
   fd \
+  ripgrep \
   glow \
   git \
   gh \
   curl \
   jq \
+  python \
+  fish \
+  termux-api \
   nodejs-lts
 
 # 2. Asegurar que shebangs de node y npx funcionen en Termux
@@ -28,7 +32,7 @@ fi
 
 # 3. Creación de directorios necesarios
 echo "[*] Creando directorios..."
-mkdir -p ~/.termux ~/.config/neofetch ~/.config/glow ~/.gemini/config
+mkdir -p ~/.termux ~/.config/neofetch ~/.config/glow ~/.config/fish ~/.gemini/config ~/.agents/skills
 
 # 4. Función de respaldo de archivos existentes
 backup_file() {
@@ -46,6 +50,8 @@ backup_file ~/.termux/font.ttf
 backup_file ~/.config/neofetch/config.conf
 backup_file ~/.config/neofetch/dracula-termux.txt
 backup_file ~/.config/glow/glow.yml
+backup_file ~/.config/fish/config.fish
+backup_file ~/AGENTS.md
 
 # 5. Copia de configuraciones
 echo "[*] Copiando configuraciones..."
@@ -53,6 +59,17 @@ cp .bashrc ~/
 cp .termux/* ~/.termux/
 cp .config/neofetch/* ~/.config/neofetch/
 cp .config/glow/* ~/.config/glow/
+if [ -f ".config/fish/config.fish" ]; then
+  cp .config/fish/config.fish ~/.config/fish/
+fi
+
+# Copiar reglas y skills de Antigravity si existen
+if [ -f "AGENTS.md" ]; then
+  cp AGENTS.md ~/
+fi
+if [ -d ".agents" ]; then
+  cp -r .agents/* ~/.agents/
+fi
 
 # Copiar configuración de Gemini / Antigravity MCP si existe
 if [ -d ".gemini/config" ]; then
