@@ -19,6 +19,17 @@ cd ~/.termux-dotfiles
 
 Al terminar, reinicia Termux o ejecuta `source ~/.bashrc`.
 
+### Instalar OpenCode
+
+Para instalar **OpenCode** (agente de código en terminal) mediante Core-Termux:
+
+```bash
+cd ~/.termux-dotfiles
+./install-opencode.sh
+```
+
+El script instala Core-Termux si no existe y luego ejecuta `core install ai --opencode`. Si aparece un menú, elige la opción **1 (glibc, recomendada)**.
+
 ---
 
 ## 🎨 Características y Temas
@@ -80,6 +91,7 @@ Tienes dos métodos compatibles sin tocar el código rastreado por Git:
 ├── .secrets.env.example        # Plantilla segura para variables de entorno
 ├── AGENTS.md                   # Reglas de seguridad para Antigravity
 ├── install.sh                  # Script de instalación y respaldo automático
+├── install-opencode.sh         # Instalador de OpenCode vía Core-Termux
 ├── README.md                   # Esta documentación
 ├── .agents/
 │   └── skills/
